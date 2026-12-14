@@ -1,9 +1,7 @@
 rootProject.name = "snyk-cleanup-tool-classic"
 
-if (gradle.parent == null) {
-    includeBuild("../util-platform-classic")
-    includeBuild("../client-snyk-classic")
-}
+includeBuild("../util-platform-classic")
+includeBuild("../client-snyk-classic")
 
 pluginManagement {
     repositories {
